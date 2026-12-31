@@ -20,7 +20,9 @@ class UpdateProductRequest extends BaseFormRequest
             'quantity' => ['required', 'integer', 'min:0'],
             'price' => ['required', 'numeric', 'min:0'],
             'sale_price' => ['nullable', 'numeric'],
-            'weight' => ['nullable', 'numeric', 'min:0']
+            'weight' => ['nullable', 'numeric', 'min:0'],
+            'image' => 'array',
+            'cover' => 'image|max:2048',
         ];
     }
 }
